@@ -12,7 +12,7 @@ single = single
 
 education = Education
 eth-name = ETH Zurich
-eth-degree = Computer Science MSc
+eth-degree = MSc in Computer Science — Theoretical Computer Science
 eth-period = September 2026 – Present
 bme-period = September 2022 – January 2026
 school-period = September 2019 – May 2022

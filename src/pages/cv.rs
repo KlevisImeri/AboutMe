@@ -16,11 +16,12 @@ pub fn ResumePage(locale: String) -> Element {
                 include_str!("../../locales/sq.ftl"),
             ))
     });
-    rsx! { ResumeContent { locale } }
+    rsx! { ResumeContent {} }
 }
 
 #[component]
-fn ResumeContent(locale: String) -> Element {
+fn ResumeContent() -> Element {
+    let locale = i18n().language().to_string();
     rsx! {
         Content {
             ContactHeader {}
@@ -110,6 +111,7 @@ fn ContactHeader() -> Element {
     let website = t!("website-url");
     rsx! {
         header { class: "relative mx-auto text-center",
+            LanguageSwitcher {}
             div { class: "inline-block text-center",
                 h1 { class: "contact-name mb-[0.5em] text-2xl font-bold", "Klevis Imeri" }
                 div { a { href: website.clone(), "{website}" } }
@@ -120,6 +122,32 @@ fn ContactHeader() -> Element {
                     span { class: "separator mx-[0.7em] text-[#ccc]", "|" }
                     a { href: "https://github.com/KlevisImeri/", class: "contact-item contact-github", "github.com/KlevisImeri" }
                 }
+            }
+        }
+    }
+}
+
+#[component]
+fn LanguageSwitcher() -> Element {
+    let is_albanian = i18n().language().language.as_str() == "sq";
+    rsx! {
+        nav {
+            class: "language-switcher",
+            "aria-label": if is_albanian { "Gjuha" } else { "Language" },
+            a {
+                href: "/",
+                hreflang: "en",
+                lang: "en",
+                "aria-current": if is_albanian { None } else { Some("page") },
+                "en"
+            }
+            span { "aria-hidden": "true", "|" }
+            a {
+                href: "/sq/",
+                hreflang: "sq",
+                lang: "sq",
+                "aria-current": if is_albanian { Some("page") } else { None },
+                "sq"
             }
         }
     }

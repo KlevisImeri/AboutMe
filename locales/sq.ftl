@@ -12,7 +12,7 @@ single = Beqar
 
 education = Arsimi
 eth-name = ETH Zürich
-eth-degree = Master në Shkenca Kompjuterike (MSc)
+eth-degree = Master në Shkenca Kompjuterike (MSc) — Shkenca Kompjuterike Teorike
 eth-period = shtator 2026 – në vazhdim
 bme-period = shtator 2022 – janar 2026
 school-period = shtator 2019 – maj 2022

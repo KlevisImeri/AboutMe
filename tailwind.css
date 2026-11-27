@@ -103,6 +103,35 @@
   @apply text-[#333] font-normal no-underline;
 }
 
+.language-switcher {
+  position: absolute;
+  top: -1.25rem;
+  right: 0;
+  display: flex;
+  gap: 0.35rem;
+  font-size: 0.7rem;
+  line-height: 1rem;
+  color: #64748b;
+}
+
+.content .language-switcher a {
+  color: inherit;
+}
+
+.content .language-switcher a[aria-current="page"] {
+  @apply text-gray-900 font-semibold underline;
+  text-underline-offset: 0.15em;
+}
+
+.content .language-switcher a:hover {
+  @apply text-gray-900;
+}
+
+.language-switcher a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
 .cv-section-heading {
   position: relative;
   display: block;
@@ -186,6 +215,7 @@
 }
 
 @media print {
+  .language-switcher,
   .cv-section:not([open]),
   .cv-entry:not([open]),
   .cv-item-collapsed {
