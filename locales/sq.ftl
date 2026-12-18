@@ -12,7 +12,8 @@ single = Beqar
 
 education = Arsimi
 eth-name = ETH Zürich
-eth-degree = Master në Shkenca Kompjuterike (MSc) — Shkenca Kompjuterike Teorike
+eth-degree = Master në Shkenca Kompjuterike (MSc)
+eth-major = Specializimi: Shkenca Kompjuterike Teorike
 eth-period = shtator 2026 – në vazhdim
 bme-period = shtator 2022 – janar 2026
 school-period = shtator 2019 – maj 2022
@@ -67,7 +68,7 @@ competitive-description = Si anëtar i grupit të programimit garues { $group } 
 
 introduction = Prezantim
 intro-greeting = Përshëndetje, jam Klevisi.
-intro-description = Aktualisht po përqendrohem te metodat formale dhe te të kuptuarit se si të ndërtojmë abstraksione më të mira për sisteme të qëndrueshme dhe tolerante ndaj defekteve. Ndërsa modelet e mëdha gjuhësore gjenerojnë gjithnjë e më shumë kod, si ta specifikojmë saktësisht atë që duam të ndërtojmë dhe si ta verifikojmë që kodi i gjeneruar e përmbush atë specifikim?
+intro-description = I dua algoritmet dhe matematikën. Aktualisht po përqendrohem te metodat formale dhe te ndërtimi i abstraksioneve më të mira për sisteme të besueshme dhe me performancë të lartë. Ndërsa modelet e mëdha gjuhësore gjenerojnë gjithnjë e më shumë kod, si ta specifikojmë saktësisht atë që duam të ndërtojmë dhe si ta verifikojmë që kodi i gjeneruar e përmbush atë specifikim?
 
 projects = Disa projekte
 and = dhe

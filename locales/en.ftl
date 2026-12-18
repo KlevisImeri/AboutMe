@@ -12,7 +12,8 @@ single = single
 
 education = Education
 eth-name = ETH Zurich
-eth-degree = MSc in Computer Science — Theoretical Computer Science
+eth-degree = MSc in Computer Science
+eth-major = Major: Theoretical Computer Science
 eth-period = September 2026 – Present
 bme-period = September 2022 – January 2026
 school-period = September 2019 – May 2022
@@ -67,7 +68,7 @@ competitive-description = As a member of BME’s { $group } competitive programm
 
 introduction = Introduction
 intro-greeting = Hi, I’m Klevis.
-intro-description = I’m currently focusing on formal methods and understanding how to build better abstractions for robust, fault-tolerant systems. As LLMs generate more and more code, how do we specify precisely what we want to build, and how do we verify that the generated code satisfies that specification?
+intro-description = I love algorithms and mathematics, and I’m currently focusing on formal methods and better abstractions for reliable, high-performance systems. As LLMs generate more and more code, how do we specify precisely what we want to build, and how do we verify that the generated code satisfies that specification?
 
 projects = Some Projects
 and = and

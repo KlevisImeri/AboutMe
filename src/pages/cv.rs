@@ -203,6 +203,9 @@ fn Education() -> Element {
                     a { href: "https://ethz.ch/en.html", {t!("view-website")} }
                 },
                 p { {t!("eth-degree")} }
+                p { class: "education-meta",
+                    {t!("eth-major")}
+                }
             }
             CvEntry {
                 heading: rsx! { strong { {t!("bme-name")} } " | " {t!("bme-period")} " | "
